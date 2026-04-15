@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+vendor_imports/
+*.log
+Thumbs.db
+Desktop.ini
